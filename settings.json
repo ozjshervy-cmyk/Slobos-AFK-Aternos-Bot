@@ -5,11 +5,13 @@
     "password": "",
     "type": "offline"
   },
-    "server": {
-    "ip": "guerza.aternos.host",
-
+      "server": {
+    "ip": "LifeSteal-IL.aternos.me",
+        
     "port": 14893,
     "version": "1.20.4"
+  },
+
   },
   "position": {
     "enabled": false,
