@@ -1,4 +1,4 @@
-onst mineflayer = require('mineflayer');
+const mineflayer = require('mineflayer');
 const { Movements, pathfinder, goals } = require('mineflayer-pathfinder');
 const { GoalBlock } = goals;
 const config = require('./settings.json');
