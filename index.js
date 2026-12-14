@@ -431,21 +431,21 @@ function createBot() {
 const mcData = require('minecraft-data')(config.server.version);
 const defaultMove = new Movements(bot, mcData);
 
-initializeModules(bot, mcData, defaultMove);
-setupLeaveRejoin(bot, createBot);
+  initializeModules(bot, mcData, defaultMove);
+// setupLeaveRejoin(bot, createBot);
 
-setTimeout(() => {
-  if (bot && botState.connected) {
-    bot.chat('/gamerule sendCommandFeedback false');
-  }
-}, 3000);
+// setTimeout(() => {
+//   if (bot && botState.connected) {
+//     bot.chat('/gamerule sendCommandFeedback false');
+//   }
+// }, 3000);
 
-setTimeout(() => {
-  if (bot && botState.connected) {
-    bot.chat('/gamemode creative');
-    console.log('[INFO] Attempted to set creative mode (requires OP)');
-  }
-}, 3000);
+// setTimeout(() => {
+//   if (bot && botState.connected) {
+//     bot.chat('/gamemode creative');
+//     console.log('[INFO] Attempted to set creative mode (requires OP)');
+//   }
+// }, 3000);
 
 });
 
