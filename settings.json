@@ -6,10 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "LifeSteal-IL.aternos.me
+    "ip": "LifeSteal-IL.aternos.me",
 
-",
-    "port": 34315,
+    "port": 14893,
     "version": "1.21.1"
   },
   "position": {
