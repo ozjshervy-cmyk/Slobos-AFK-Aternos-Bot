@@ -6,9 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "lifesteal-isral.aternos.me
+   "ip": "lifesteal-isral.aternos.me",
 
-",
     "port": 34315,
     "version": "1.21.11"
   },
