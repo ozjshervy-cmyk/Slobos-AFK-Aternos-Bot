@@ -74,11 +74,11 @@
     "place-night": false
   },
   "discord": {
-    "enabled": true,
-    "webhookUrl": "הדבק_כאן_את_הקישור_החדש_שלך",
+    "enabled": false,
+    "webhookUrl": "https://discord.com",
     "events": {
-      "connect": true,
-      "disconnect": true,
+      "connect": false,
+      "disconnect": false,
       "chat": false
     }
   },
