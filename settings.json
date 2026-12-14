@@ -5,13 +5,10 @@
     "password": "",
     "type": "offline"
   },
-      "server": {
+  "server": {
     "ip": "mosquitofish.aternos.host",
-        
     "port": 14893,
     "version": "1.20.4"
-  },
-
   },
   "position": {
     "enabled": false,
@@ -25,8 +22,8 @@
       "password": ""
     },
     "anti-afk": {
-      "enabled": true,
-      "sneak": true
+      "enabled": false,
+      "sneak": false
     },
     "chat-messages": {
       "enabled": false,
@@ -87,4 +84,4 @@
   "chat": {
     "respond": false
   }
-
+}
