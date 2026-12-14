@@ -1,11 +1,9 @@
 {
   "name": "AFK Bot",
-    "bot-account": {
+  "bot-account": {
     "username": "PerzaanAFK",
     "password": "",
     "type": "offline"
-  },
-
   },
   "server": {
     "ip": "mosquitofish.aternos.host",
