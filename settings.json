@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "donkey.aternos.host
-",
+     "ip": "donkey.aternos.host",
+
     "port": 14893,
     "version": "1.20.4"
   },
