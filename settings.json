@@ -8,7 +8,8 @@
   "server": {
     "ip": "billfish.aternos.host",
 
-    "port": 14893,
+    "port": 53548
+,
     "version": "1.20.4"
   },
   "position": {
