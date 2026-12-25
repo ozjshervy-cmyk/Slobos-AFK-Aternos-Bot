@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "hammerjaw.aternos.host",
+    "ip": "billfish.aternos.host",
 
     "port": 14893,
     "version": "1.20.4"
